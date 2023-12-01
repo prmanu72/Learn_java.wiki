@@ -9,6 +9,7 @@ From course - [Java and Spring Framework for Beginners with Spring Boot](https:/
 * Java Runtime environment
 * Provides libraries and environment to JVM to run byte code
 * JDK [ JRE [JVM] ]
+* Java code can be run anywhere provided JRE and JVM are present
 ### Java Basics
 1. Java is object oriented, hence code must be in form of classes.
 
